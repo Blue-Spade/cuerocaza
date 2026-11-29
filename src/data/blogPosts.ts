@@ -123,7 +123,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: "Team CUEROCAZA",
       role: "Style & Craft Advisors",
     },
-    heroImage: "/leather-wallet-buyers-guide.jpg",
+    heroImage: "/wallet-blog-hero.jpg",
     content: {
       introduction: [
         "Walk into any shopping mall and the wallet section will overwhelm you in thirty seconds flat. Slim. Bifold. Trifold. Card-only. Money-clip. RFID-blocking. Genuine Leather. Genuine Synthetic. Genuine Confusion.",
