@@ -1,4 +1,4 @@
-export interface BlogPost {
+﻿export interface BlogPost {
   id: string;
   slug: string;
   title: string;
@@ -201,9 +201,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "5",
     slug: "anatomy-of-italian-full-grain-leather",
-    title: "The Honest Guide to Genuine Full-Grain Leather: Why Your Fatherâ€™s Wallet Never Peeled",
+    title: "The Honest Guide to Genuine Full-Grain Leather: Why Your Father's Wallet Never Peeled",
     subtitle: "That shiny 'Genuine Leather' stamp in the mall isn't the badge of honor you think it is. Hereâ€™s what real, uncut hide actually feels like â€” and why true craft gets better with every passing year.",
-    excerpt: "Weâ€™ve all seen that gold-embossed 'Genuine Leather' stamp. But why do department store wallets crack after 18 months, while grandfatherâ€™s briefcase looks richer than ever? Letâ€™s talk about uncut full-grain hides, living patina, and the difference between real craft and painted plastic.",
+    excerpt: "We've all seen that gold-embossed 'Genuine Leather' stamp. But why do department store wallets crack after 18 months, while grandfather's briefcase looks richer than ever? Let's talk about uncut full-grain hides, living patina, and the difference between real craft and painted plastic.",
     publishedAt: "July 15, 2026",
     readTime: "6 min read",
     category: "Craftsmanship & Materials",
@@ -223,7 +223,7 @@ export const BLOG_POSTS: BlogPost[] = [
       brandMeaning: {
         calloutTitle: "The Craftsman's Rule",
         spanishOrigin: "If a hide doesn't breathe, flex, and wear its scars with pride, it isn't leather â€” it's plastic pretending to have a pulse.",
-        philosophy: "At CUEROCAZA, we never sand down natureâ€™s grain to make high-speed factory cutting machines happy. We hand-select dense European hides that preserve every original pore, scar, and fiber."
+        philosophy: "At CUEROCAZA, we never sand down Nature's grain to make high-speed factory cutting machines happy. We hand-select dense European hides that preserve every original pore, scar, and fiber."
       },
       anatomyBreakdown: {
         title: "The 4 Grades of Leather Ranked by Longevity",
@@ -265,7 +265,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           number: "02",
-          title: "What Full-Grain Means: Natureâ€™s Unbroken Armor",
+          title: "What Full-Grain Means: Nature's Unbroken Armor",
           highlight: "No sandpaper. No chemical makeup. Just the densest, most durable fibers on earth.",
           body: "Full-grain leather is the topmost layer of the hide, right underneath the animalâ€™s hair. It contains the tightest, most densely interwoven protein fibers in existence. In full-grain processing, nobody touches the surface with sandpaper or buffing wheels. Everything nature engineered to protect the animal from wind, rain, and briars remains 100% intact. Because the grain is uncut, moisture and natural oils can migrate naturally through the pores. It doesnâ€™t crack when folded; it doesn't peel in the humidity; it flexes and softens like an old friend."
         },
@@ -273,7 +273,7 @@ export const BLOG_POSTS: BlogPost[] = [
           number: "03",
           title: "The Beauty of Scars: Why Perfect Means Fake",
           highlight: "A factory machine demands dead uniformity. An artisan looks for life.",
-          body: "If you walk into a luxury boutique and inspect twenty bags where every single square centimeter looks mathematically identical, you are looking at heavy pigmented correction. Cattle live real lives â€” they brush against thornbushes, get bitten by insects, and stretch as they roam open pastures. On a genuine full-grain piece from CUEROCAZA, you will see subtle neck wrinkles, gentle tonal variations, and the faint memory of a healed briar scratch. These are not defects. They are natureâ€™s fingerprints. It guarantees that no other human being on earth is carrying the exact same piece as you."
+          body: "If you walk into a luxury boutique and inspect twenty bags where every single square centimeter looks mathematically identical, you are looking at heavy pigmented correction. Cattle live real lives â€” they brush against thornbushes, get bitten by insects, and stretch as they roam open pastures. On a genuine full-grain piece from CUEROCAZA, you will see subtle neck wrinkles, gentle tonal variations, and the faint memory of a healed briar scratch. These are not defects. They are Nature's fingerprints. It guarantees that no other human being on earth is carrying the exact same piece as you."
         },
         {
           number: "04",
