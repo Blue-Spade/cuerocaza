@@ -130,3 +130,8 @@ export const VisitorCounter: React.FC<VisitorCounterProps> = ({
     </div>
   );
 };
+
+// Static hook — returns the fixed BASE_VISITOR_COUNT (no auto-increment)
+export function useVisitorCount() {
+  return { count: BASE_VISITOR_COUNT };
+}
